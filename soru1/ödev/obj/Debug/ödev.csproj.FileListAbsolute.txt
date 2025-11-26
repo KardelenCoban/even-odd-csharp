@@ -1,0 +1,7 @@
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\obj\Debug\ödev.csproj.AssemblyReference.cache
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\obj\Debug\ödev.csproj.CoreCompileInputs.cache
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\bin\Debug\ödev.exe.config
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\bin\Debug\ödev.exe
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\bin\Debug\ödev.pdb
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\obj\Debug\ödev.exe
+C:\Users\karde\OneDrive\Desktop\ödev\ödev\obj\Debug\ödev.pdb
